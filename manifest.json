@@ -1,0 +1,19 @@
+{
+  "name": "CMMS Pro — Mantenimiento y Refacciones",
+  "short_name": "CMMS Pro",
+  "description": "Calendario de mantenimiento, órdenes de trabajo, inventario de refacciones y manuales SOP para PC y móvil.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%230f172a'/%3E%3Cpath d='M52 132L126 58M104 54h30v30M58 108v30h30' stroke='%2338bdf8' stroke-width='14' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
