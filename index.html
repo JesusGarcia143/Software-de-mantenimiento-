@@ -578,8 +578,8 @@
         e.preventDefault();
         if (!sopTitle.trim()) return;
         const steps = sopStepsText
-          .split('
-')
+          .split(/\r?\n/)
+
           .map((line) => line.replace(/^\d+[\.)\-\s]*/, '').trim())
           .filter(Boolean);
         const num = String(state.sops.length + 1).padStart(3, '0');
